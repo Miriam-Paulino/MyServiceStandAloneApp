@@ -1,0 +1,7 @@
+{
+  "name": "MyServiceStandAloneApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
