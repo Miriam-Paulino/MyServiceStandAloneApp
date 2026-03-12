@@ -5,16 +5,30 @@
     </ion-title>
   </ion-toolbar>
 </ion-header>
-
 <ion-content [fullscreen]="true">
   <ion-header collapse="condense">
     <ion-toolbar>
       <ion-title size="large">Blank</ion-title>
     </ion-toolbar>
   </ion-header>
-
   <div id="container">
     <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <div>
+      <ion-text>Ingresa tu nombre de usuario y tu fecha de nacimiento dd/mm/yyyy</ion-text>
+    </div>
+    <ion-input [(ngModel)]="userName" (keyup)="setUsuarioName($event)" placeholder="Username"></ion-input>
+
+       <div style="display: flex; gap: 10px;">
+      <p style="flex: 1;">
+        <ion-input type="date" [(ngModel)]="userBirthDate" (click)="setUsuarioBirthDate($event)">
+        </ion-input>
+    </div>
+
+    <ion-button [routerLink]="(['/dias'])">
+      Calcular días vividos en página nueva a partir de edad dd/mm/yyyy
+    </ion-button>
+    <p>Start with Ionic {{usuario.getName()}}
+      <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a>
+    </p>
   </div>
 </ion-content>
